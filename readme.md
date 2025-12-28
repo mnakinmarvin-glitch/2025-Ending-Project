@@ -1,0 +1,1 @@
+Viktig fil å ha med når det gjelder prosjekter.
